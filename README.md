@@ -31,7 +31,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 ## Features
 
-- Modern Next.js 14 with TypeScript
+- Modern Next.js 16 with TypeScript
 - CSS Modules for component styling
 - Responsive design
 - Optimized images using Next.js Image component
