@@ -1,0 +1,40 @@
+.root {
+height: var(--height-48);
+flex: 1;
+border-radius: var(--br-8) var(--br-0) var(--br-0) var(--br-8);
+background-color: var(--Blue-Gray-100);
+border: 1px solid var(--Blue-Gray-300);
+box-sizing: border-box;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: var(--padding-16);
+text-align: left;
+font-size: var(--fs-20);
+color: var(--Blue-Gray-900);
+font-family: var(--font-inter);
+}
+.root:active {
+background-color: var(--Blue-Gray-100);
+margin-left: unset;
+border-radius: var(--br-8) var(--br-0) var(--br-0) var(--br-8);
+}
+.iconJamIconsOutlineL {
+height: var(--height-24);
+width: var(--width-24);
+position: relative;
+flex-shrink: 0;
+}
+.textContainer {
+display: flex;
+align-items: center;
+justify-content: center;
+padding: var(--padding-0) var(--padding-16);
+flex-shrink: 0;
+}
+.title {
+position: relative;
+letter-spacing: -0.02em;
+font-weight: 600;
+}
+

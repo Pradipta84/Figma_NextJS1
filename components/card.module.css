@@ -1,0 +1,109 @@
+.card {
+width: var(--width-447);
+border-radius: var(--br-12);
+background-color: var(--Heading-6);
+border: var(--border-1);
+box-sizing: border-box;
+flex-shrink: 0;
+display: flex;
+align-items: flex-end;
+padding: var(--padding-0) var(--padding-1) var(--padding-79);
+gap: var(--gap-455);
+max-width: 100%;
+z-index: 1;
+text-align: left;
+font-size: var(--fs-20);
+color: var(--color-gray-100);
+font-family: var(--font-inter);
+}
+.frameParent {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: var(--gap-27);
+flex-shrink: 0;
+max-width: 100%;
+}
+.frameChild {
+align-self: stretch;
+height: var(--height-205);
+position: relative;
+max-width: 100%;
+flex-shrink: 0;
+object-fit: contain;
+}
+.frameWrapper {
+align-self: stretch;
+display: flex;
+align-items: flex-start;
+padding: var(--padding-0) var(--padding-16) var(--padding-0) var(--padding-15);
+box-sizing: border-box;
+max-width: 100%;
+}
+.frameGroup {
+flex: 1;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+justify-content: center;
+gap: var(--gap-35);
+max-width: 100%;
+}
+.loremIpsumDolorSitAmetConParent {
+align-self: stretch;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: var(--gap-16);
+}
+.loremIpsumDolor {
+margin: 0;
+align-self: stretch;
+position: relative;
+font-size: inherit;
+letter-spacing: -0.02em;
+font-weight: 600;
+font-family: inherit;
+}
+.cardLoremIpsumDolor {
+align-self: stretch;
+position: relative;
+font-size: var(--fs-18);
+line-height: var(--lh-25);
+color: var(--BodyColour);
+}
+.learnMoreParent {
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+gap: var(--gap-4);
+font-size: var(--fs-16);
+color: var(--color-mediumslateblue);
+}
+.learnMore {
+position: relative;
+letter-spacing: -0.04em;
+font-weight: 600;
+}
+.frameItem {
+width: var(--width-84);
+height: var(--height-2);
+position: relative;
+border-top: var(--border-11);
+box-sizing: border-box;
+}
+.cardInner {
+height: var(--height-338);
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+flex-shrink: 0;
+}
+.frameInner {
+width: var(--width-10);
+height: var(--height-270);
+position: relative;
+background-color: var(--color-darkslateblue);
+flex-shrink: 0;
+}
+

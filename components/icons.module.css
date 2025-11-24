@@ -1,0 +1,59 @@
+.decorationicons {
+margin: 0 !important;
+position: absolute;
+top: 211px;
+left: 632px;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: var(--gap-16);
+z-index: 0;
+}
+.row {
+width: var(--width-176);
+height: var(--height-16);
+position: relative;
+}
+.iconJamIconsOutlineL {
+position: absolute;
+top: 0px;
+left: 0px;
+width: var(--width-16);
+height: var(--height-16);
+}
+.decorationiconsIconJamIconsOutlineL {
+position: absolute;
+top: 0px;
+left: 32px;
+width: var(--width-16);
+height: var(--height-16);
+}
+.iconJamIconsOutlineL2 {
+position: absolute;
+top: 0px;
+left: 64px;
+width: var(--width-16);
+height: var(--height-16);
+}
+.iconJamIconsOutlineL3 {
+position: absolute;
+top: 0px;
+left: 96px;
+width: var(--width-16);
+height: var(--height-16);
+}
+.iconJamIconsOutlineL4 {
+position: absolute;
+top: 0px;
+left: 128px;
+width: var(--width-16);
+height: var(--height-16);
+}
+.iconJamIconsOutlineL5 {
+position: absolute;
+top: 0px;
+left: 160px;
+width: var(--width-16);
+height: var(--height-16);
+}
+

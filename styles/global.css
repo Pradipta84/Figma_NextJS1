@@ -1,0 +1,246 @@
+/* stylelint-disable at-rule-no-unknown */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ShadCN / Tailwind tokens */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 0 0% 3.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.75rem;
+
+    /* Design tokens from the provided UI */
+    --font-inter: 'Inter', sans-serif;
+    --font-figtree: 'Figtree', sans-serif;
+    --font-roboto: 'Roboto', sans-serif;
+    --font-roboto-condensed: 'Roboto Condensed', sans-serif;
+    --Background-color: #f4f4f4;
+    --Bg: #fbfbfb;
+    --Black: #111;
+    --Instead-of-Black: #0e0d0d;
+    --While-Hover: #9f9f9f;
+    --Blue-600: #2563eb;
+    --Blue-Gray-100: #f1f5f9;
+    --Blue-Gray-200: #e2e8f0;
+    --Blue-Gray-300: #cbd5e1;
+    --Blue-Gray-600: #475569;
+    --Blue-Gray-900: #0f172a;
+    --BodyColour: #000;
+    --color-cornflowerblue: #4080d4;
+    --color-darkslateblue: #1959ac;
+    --color-darkslategray: #3b3b3b;
+    --color-gainsboro-100: #e6e6e6;
+    --color-gainsboro-200: #dbdbdb;
+    --color-gray-100: #222;
+    --color-gray-200: #171e2b;
+    --color-gray-300: rgba(17, 17, 17, 0.2);
+    --color-gray-400: rgba(255, 255, 255, 0.6);
+    --color-lightgray-100: #d4d4d4;
+    --color-lightskyblue: #80b0ed;
+    --color-mediumslateblue: #0546d2;
+    --color-midnightblue: #043898;
+    --color-royalblue-100: #155ada;
+    --color-silver-100: #c3c3c3;
+    --color-silver-200: #c2c2c2;
+    --color-whitesmoke-100: #f8f8f8;
+    --color-whitesmoke-200: #f3f3f3;
+    --color-whitesmoke-300: #f1f1f1;
+    --color-whitesmoke-400: #f1f0f0;
+    --Default-Alert: #da1e28;
+    --Default-White: #fff;
+    --Green-100: #dcfce7;
+    --Green-800: #166534;
+    --Heading-6: #fff;
+    --Purple-100: #f3e8ff;
+    --Purple-800: #6b21a8;
+    --Violet-600: #7c3aed;
+    --White: #fff;
+    --gap-4: 4px;
+    --gap-6: 6px;
+    --gap-8: 8px;
+    --gap-10: 10px;
+    --gap-16: 16px;
+    --gap-20: 20px;
+    --gap-24: 24px;
+    --gap-27: 27px;
+    --gap-32: 32px;
+    --gap-35: 35px;
+    --gap-40: 40px;
+    --gap-48: 48px;
+    --gap-60: 60px;
+    --gap-80: 80px;
+    --gap-455: 455px;
+    --padding-0: 0px;
+    --padding-1: 1px;
+    --padding-4: 4px;
+    --padding-8: 8px;
+    --padding-9: 9px;
+    --padding-10: 10px;
+    --padding-12: 12px;
+    --padding-15: 15px;
+    --padding-16: 16px;
+    --padding-19: 19px;
+    --padding-20: 20px;
+    --padding-24: 24px;
+    --padding-25: 25px;
+    --padding-30: 30px;
+    --padding-32: 32px;
+    --padding-36: 36px;
+    --padding-40: 40px;
+    --padding-41: 41px;
+    --padding-48: 48px;
+    --padding-60: 60px;
+    --padding-67: 67px;
+    --padding-79: 79px;
+    --padding-80: 80px;
+    --padding-100: 100px;
+    --padding-0_5: 0.5px;
+    --padding-5_5: 5.5px;
+    --br-0: 0px;
+    --br-4: 4px;
+    --br-5: 5px;
+    --br-6: 6px;
+    --br-8: 8px;
+    --br-10: 10px;
+    --br-12: 12px;
+    --br-100: 100px;
+    --fs-12: 12px;
+    --fs-14: 14px;
+    --fs-15: 15px;
+    --fs-16: 16px;
+    --fs-18: 18px;
+    --fs-20: 20px;
+    --fs-24: 24px;
+    --fs-32: 32px;
+    --fs-42: 42px;
+    --fs-72: 72px;
+    --border-1: 1px solid var(--color-whitesmoke-400);
+    --border-2: 2px solid var(--Blue-600);
+    --border-3: 1px solid var(--Blue-Gray-200);
+    --border-11: 2px solid var(--color-mediumslateblue);
+    --border-21: 1px solid var(--color-gray-300);
+    --Bgdrop: 0px 4px 25px rgba(0, 0, 0, 0.15);
+    --Button-Shadow: 0px 4px 20px rgba(0, 0, 0, 0.15);
+    --Shadow-Dark-XL: 0px 20px 25px -5px rgba(0, 0, 0, 0.1),
+      0px 0px 10px rgba(0, 0, 0, 0.07);
+    --gradient-1: linear-gradient(90deg, var(--color-midnightblue), #079902 50.4%, #170041);
+    --height-2: 2px;
+    --height-4: 4px;
+    --height-12: 12px;
+    --height-16: 16px;
+    --height-20: 20px;
+    --height-24: 24px;
+    --height-38: 38px;
+    --height-48: 48px;
+    --height-60: 60px;
+    --height-64: 64px;
+    --height-96: 96px;
+    --height-205: 205px;
+    --height-220: 220px;
+    --height-270: 270px;
+    --height-338: 338px;
+    --height-14_7: 14.7px;
+    --height-83_4: 83.4px;
+    --width-8: 8px;
+    --width-10: 10px;
+    --width-12: 12px;
+    --width-16: 16px;
+    --width-24: 24px;
+    --width-36: 36px;
+    --width-64: 64px;
+    --width-84: 84px;
+    --width-96: 96px;
+    --width-156: 156px;
+    --width-176: 176px;
+    --width-348: 348px;
+    --width-380: 380px;
+    --width-447: 447px;
+    --width-708: 708px;
+    --lh-23: 23px;
+    --lh-24: 24px;
+    --lh-25: 25px;
+    --ls-3: 3px;
+    --ls--0_02: -0.02;
+    --ls--0_04: -0.04;
+    --ls-0_5: 0.5px;
+    --Shadow-Dark-S: drop-shadow(0px 1px 3px rgba(0, 0, 0, 0.1))
+      drop-shadow(0px 0px 2px rgba(0, 0, 0, 0.07));
+  }
+
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    margin: 0;
+    line-height: 1.5;
+    font-family: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+/* stylelint-enable at-rule-no-unknown */

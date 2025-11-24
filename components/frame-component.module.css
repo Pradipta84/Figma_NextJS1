@@ -1,0 +1,43 @@
+.sureDriveAssistFinalLogo0Parent {
+align-self: stretch;
+display: flex;
+align-items: flex-start;
+gap: var(--gap-16);
+text-align: left;
+font-size: var(--fs-20);
+color: var(--color-gray-100);
+font-family: var(--font-inter);
+}
+.sureDriveAssistFinalLogo0Icon {
+height: 38.5px;
+width: var(--width-36);
+position: relative;
+object-fit: cover;
+}
+.loremIpsumDolorSitAmetConParent {
+flex: 1;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: 9px;
+min-width: 422px;
+}
+.loremIpsumDolor {
+margin: 0;
+align-self: stretch;
+position: relative;
+font-size: inherit;
+letter-spacing: -0.02em;
+font-weight: 600;
+font-family: inherit;
+}
+.sureDriveAssistFinalLogo0ParentLoremIpsumDolor {
+align-self: stretch;
+height: 75px;
+position: relative;
+font-size: var(--fs-18);
+line-height: var(--lh-25);
+color: var(--BodyColour);
+display: inline-block;
+}
+

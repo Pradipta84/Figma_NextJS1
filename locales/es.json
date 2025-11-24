@@ -1,0 +1,51 @@
+{
+  "common": {
+    "logo": "LOGO",
+    "submit": "Enviar",
+    "buttonText": "Texto del Botón",
+    "readMore": "Leer Más",
+    "learnMore": "Aprender Más",
+    "getStarted": "Comenzar",
+    "signIn": "Iniciar Sesión",
+    "signUp": "Registrarse",
+    "contact": "Contacto",
+    "about": "Acerca de",
+    "services": "Servicios",
+    "products": "Productos"
+  },
+  "navbar": {
+    "menuItem1": "Inicio",
+    "menuItem2": "Servicios",
+    "menuItem3": "Acerca de"
+  },
+  "hero": {
+    "title": "Lorem ipsum dolor sit amet",
+    "description": "Lorem ipsum dolor sit amet consectetur. Enim netus cras congue quis elit sociis. Sed mi rhoncus id habitant. In urna tellus nisi platea morbi libero imperdiet neque. Justo suspendisse tristique posuere quis eget viverra. Nunc euismod ultrices etiam nulla habitasse.",
+    "emailPlaceholder": "Ingrese su correo electrónico",
+    "noCreditCard": "¡No se requiere tarjeta de crédito!"
+  },
+  "services": {
+    "title": "Nuestros Servicios",
+    "subtitle": "Lo que ofrecemos",
+    "description": "Lorem ipsum dolor sit amet consectetur. Amet sodales sociis facilisis donec dui."
+  },
+  "footer": {
+    "copyright": "© 2025 Todos los derechos reservados",
+    "links": "Enlaces Rápidos",
+    "social": "Síguenos"
+  },
+  "form": {
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "phone": "Número de Teléfono",
+    "message": "Mensaje",
+    "namePlaceholder": "Su nombre",
+    "emailPlaceholder": "su.correo@ejemplo.com",
+    "phonePlaceholder": "+1 (555) 000-0000",
+    "submit": "Enviar",
+    "terms": "Al enviar este formulario, acepta nuestros",
+    "termsOfService": "Términos de Servicio",
+    "privacyPolicy": "Política de Privacidad"
+  }
+}
+
